@@ -1,1 +1,1 @@
-![image](https://github.com/badosz0/README/blob/master/dino.gif)
+![image](https://github.com/Dymidless/README.md/blob/main/dino.gif)
